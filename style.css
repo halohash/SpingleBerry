@@ -68,43 +68,45 @@ main {
 }
 
 .broadcast-container {
-    position: relative;
-    flex: 1;
-    min-height: 300px;
-    width: 100%;
-    background: #000;
-    border: 1px solid #333;
-    box-shadow: 0 0 12px rgba(0, 0, 0, 0.7);
-    overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex: 1;
+  min-height: 300px;
+  width: 100%;
+  background: #000;
+  border: 1px solid #333;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.7);
+  overflow: hidden;
 }
 
-iframe {
-    display: block;
-    width: 100%;
-    height: 100%;
-    min-height: 300px;
-    border: none;
-    background: #000;
+.broadcast-container iframe {
+  display: block;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  border: none;
+  background: #000;
 }
 
 .ticker {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    min-height: 38px;
-    display: flex;
-    align-items: center;
-    padding: 8px 16px;
-    color: #FFFFFF;
-    font-size: 15px;
-    font-weight: 600;
-    line-height: 1.5;
-    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
-    z-index: 5;
-    overflow-wrap: anywhere;
-    transition: background-color 0.2s;
+  flex-shrink: 0;
+  width: 100%;
+  min-height: 38px;
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  box-sizing: border-box;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  z-index: 5;
+  overflow-wrap: anywhere;
+  transition: background-color 0.2s;
 }
+
 
 .ticker.normal {
     background-color: #33B5E5;
